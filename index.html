@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="前端开发工程师个人网站 - 展示项目、技能和经验">
+    <meta name="keywords" content="前端开发, HTML, CSS, JavaScript, 个人网站, 简历">
+    <meta name="author" content="[黄钰钏]">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="[黄钰钏] - 前端开发工程师">
+    <meta property="og:description" content="热爱前端开发，专注于创建简洁、美观且易用的网站">
+    <meta property="og:type" content="website">
+    <title>[黄钰钏] - 前端开发工程师 | 个人作品集</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="主导航">
+            <div class="container">
+                <a href="#" class="logo" aria-label="返回首页">[黄钰钏]</a>
+                <button class="mobile-menu-btn" aria-label="切换导航菜单" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                <div class="nav-actions">
+                    <button class="theme-toggle" aria-label="切换主题" title="切换夜间模式">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary btn-resume" aria-label="下载简历">
+                        <i class="fas fa-download"></i>
+                        简历
+                    </a>
+                </div>
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a href="#about" role="menuitem">关于我</a></li>
+                    <li role="none"><a href="#skills" role="menuitem">技能栈</a></li>
+                    <li role="none"><a href="#projects" role="menuitem">项目作品</a></li>
+                    <li role="none"><a href="#learning" role="menuitem">学习历程</a></li>
+                    <li role="none"><a href="#contact" role="menuitem">联系方式</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <button class="back-to-top" aria-label="回到顶部" title="回到顶部">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <main role="main">
+        <section id="about" class="about animate-on-scroll slide-up" aria-labelledby="about-heading">
+            <div class="container">
+                <header class="section-header animate-on-scroll slide-up">
+                    <h1 id="about-heading">关于我</h1>
+                    <span class="section-divider" aria-hidden="true"></span>
+                </header>
+                <div class="about-content">
+                    <div class="profile-wrapper animate-on-scroll slide-in-left">
+                        <div class="profile-image">
+                            <img src="微信图片_20260107103926_33_42.jpg" alt="[黄钰钏]的个人头像" loading="lazy" width="300" height="300">
+                            <div class="profile-overlay">
+                                <span class="status-indicator" aria-label="当前状态：正在学习"></span>
+                                <span class="status-text">学习中</span>
+                            </div>
+                        </div>
+                        <div class="profile-badges">
+                            <span class="badge animate-on-scroll slide-up" style="transition-delay: 0.1s;">前端开发</span>
+                            <span class="badge animate-on-scroll slide-up" style="transition-delay: 0.2s;">HTML5</span>
+                            <span class="badge animate-on-scroll slide-up" style="transition-delay: 0.3s;">CSS3</span>
+                        </div>
+                    </div>
+                    <article class="about-text animate-on-scroll slide-in-right">
+                        <h2>你好，我是 <strong class="highlight">黄钰钏</strong></h2>
+                        <p class="lead">我是一名<strong>充满热情的前端开发学习者</strong>，专注于使用现代Web技术创建优雅、高效的用户界面。</p>
+                        
+                        <div class="about-details">
+                            <div class="detail-item animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <h3>🎯 发展方向</h3>
+                                <p>专注于前端开发领域，致力于成为专业的前端工程师。目前正在系统学习HTML5、CSS3和JavaScript，打好坚实的技术基础。</p>
+                            </div>
+                            
+                            <div class="detail-item animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <h3>💡 技术理念</h3>
+                                <p>相信<strong>代码即艺术</strong>，追求简洁、高效、可维护的代码实现。注重用户体验，擅长将复杂需求转化为优雅的解决方案。</p>
+                            </div>
+                            
+                            <div class="detail-item animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <h3>🚀 学习态度</h3>
+                                <p>保持<strong>空杯心态</strong>，持续学习新技术、新工具。活跃于技术社区，定期阅读技术文档和优秀开源项目源码。</p>
+                            </div>
+                        </div>
+
+                        <div class="about-stats">
+                            <div class="stat animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <span class="stat-number">6</span>
+                                <span class="stat-label">个月学习时长</span>
+                            </div>
+                            <div class="stat animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <span class="stat-number">5</span>
+                                <span class="stat-label">个完成项目</span>
+                            </div>
+                            <div class="stat animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <span class="stat-number">100+</span>
+                                <span class="stat-label">小时代码练习</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills animate-on-scroll slide-up" aria-labelledby="skills-heading">
+            <div class="container">
+                <header class="section-header animate-on-scroll slide-up">
+                    <h1 id="skills-heading">技能栈</h1>
+                    <span class="section-divider" aria-hidden="true"></span>
+                    <p class="section-subtitle">技术能力可视化展示</p>
+                </header>
+                
+                <div class="skill-filters animate-on-scroll slide-up">
+                    <button class="skill-filter-btn active" data-filter="all">全部</button>
+                    <button class="skill-filter-btn" data-filter="core">核心技能</button>
+                    <button class="skill-filter-btn" data-filter="tech">技术能力</button>
+                    <button class="skill-filter-btn" data-filter="learning">正在学习</button>
+                    <button class="skill-filter-btn" data-filter="soft">软技能</button>
+                </div>
+                
+                <div class="skills-grid">
+                    <article class="skill-category animate-on-scroll slide-up" data-category="core" style="transition-delay: 0.1s;">
+                        <div class="skill-category-header">
+                            <h3>核心技能</h3>
+                            <span class="skill-icon">⚡</span>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 语义化</span>
+                                    <span class="skill-level">熟练</span>
+                                </div>
+                                <div class="skill-progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="skill-progress-bar" style="--progress: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS3 布局与样式</span>
+                                    <span class="skill-level">熟练</span>
+                                </div>
+                                <div class="skill-progress" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="skill-progress-bar" style="--progress: 80%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Flexbox 布局</span>
+                                    <span class="skill-level">熟练</span>
+                                </div>
+                                <div class="skill-progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="skill-progress-bar" style="--progress: 75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS Grid 布局</span>
+                                    <span class="skill-level">基础</span>
+                                </div>
+                                <div class="skill-progress" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="skill-progress-bar" style="--progress: 60%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">响应式设计</span>
+                                    <span class="skill-level">熟练</span>
+                                </div>
+                                <div class="skill-progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="skill-progress-bar" style="--progress: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-category animate-on-scroll slide-up" data-category="tech" style="transition-delay: 0.2s;">
+                        <div class="skill-category-header">
+                            <h3>技术能力</h3>
+                            <span class="skill-icon">🛠️</span>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.1s;">响应式网页设计</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.2s;">CSS 动画</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.3s;">表单验证</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.4s;">SEO 基础</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.5s;">可访问性</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.6s;">浏览器调试</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.7s;">Git 版本控制</span>
+                            <span class="skill-tag animate-on-scroll slide-up" style="transition-delay: 0.8s;">Chrome DevTools</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-category animate-on-scroll slide-up" data-category="learning" style="transition-delay: 0.3s;">
+                        <div class="skill-category-header">
+                            <h3>正在学习</h3>
+                            <span class="skill-icon">📚</span>
+                        </div>
+                        <div class="learning-list">
+                            <div class="learning-item animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <span class="learning-icon">⬆️</span>
+                                <div class="learning-content">
+                                    <strong>JavaScript 基础</strong>
+                                    <p>计划在3个月内掌握核心概念</p>
+                                </div>
+                            </div>
+                            <div class="learning-item animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <span class="learning-icon">⬆️</span>
+                                <div class="learning-content">
+                                    <strong>Vue.js 框架</strong>
+                                    <p>了解组件化开发思想</p>
+                                </div>
+                            </div>
+                            <div class="learning-item animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <span class="learning-icon">📅</span>
+                                <div class="learning-content">
+                                    <strong>TypeScript</strong>
+                                    <p>预计下季度开始学习</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-category animate-on-scroll slide-up" data-category="soft" style="transition-delay: 0.4s;">
+                        <div class="skill-category-header">
+                            <h3>软技能</h3>
+                            <span class="skill-icon">💪</span>
+                        </div>
+                        <div class="soft-skills">
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <span class="soft-skill-icon">🗣️</span>
+                                <span>技术文档阅读能力</span>
+                            </div>
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <span class="soft-skill-icon">🤝</span>
+                                <span>良好的沟通能力</span>
+                            </div>
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <span class="soft-skill-icon">🔍</span>
+                                <span>问题分析与解决</span>
+                            </div>
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.4s;">
+                                <span class="soft-skill-icon">📝</span>
+                                <span>代码规范意识</span>
+                            </div>
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.5s;">
+                                <span class="soft-skill-icon">⏰</span>
+                                <span>时间管理能力</span>
+                            </div>
+                            <div class="soft-skill animate-on-scroll slide-up" style="transition-delay: 0.6s;">
+                                <span class="soft-skill-icon">🌱</span>
+                                <span>持续学习习惯</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects animate-on-scroll slide-up" aria-labelledby="projects-heading">
+            <div class="container">
+                <header class="section-header animate-on-scroll slide-up">
+                    <h1 id="projects-heading">项目作品</h1>
+                    <span class="section-divider" aria-hidden="true"></span>
+                    <p class="section-subtitle">实践经验与动手能力展示</p>
+                </header>
+                
+                <div class="projects-grid">
+                    <article class="project-card animate-on-scroll slide-up" data-category="HTML/CSS" style="transition-delay: 0.1s;">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250" alt="个人作品集网站截图" loading="lazy" width="400" height="250">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="查看项目详情">
+                                    <span class="link-icon">🔗</span>
+                                    查看详情
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <header class="project-header">
+                                <h3>个人作品集网站</h3>
+                                <div class="project-tags">
+                                    <span class="project-tag">HTML5</span>
+                                    <span class="project-tag">CSS3</span>
+                                    <span class="project-tag">响应式</span>
+                                </div>
+                            </header>
+                            <p class="project-description">使用纯HTML和CSS构建的响应式个人网站，包含完整的项目展示、技能介绍和联系功能。采用语义化标签和CSS Grid/Flexbox布局。</p>
+                            <div class="project-features">
+                                <h4>主要特点：</h4>
+                                <ul>
+                                    <li>响应式设计，适配各种设备</li>
+                                    <li>CSS动画效果，提升用户体验</li>
+                                    <li>语义化HTML结构，SEO友好</li>
+                                    <li>清晰的代码结构和注释</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <h4>技术要点：</h4>
+                                <p>Flexbox布局、Grid布局、CSS动画、表单设计、SEO优化</p>
+                            </div>
+                            <footer class="project-footer">
+                                <a href="#" class="btn btn-primary">查看源码</a>
+                                <a href="#" class="btn btn-secondary">在线演示</a>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="project-card animate-on-scroll slide-up" data-category="HTML/CSS" style="transition-delay: 0.2s;">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250" alt="电商产品展示页面截图" loading="lazy" width="400" height="250">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="查看项目详情">
+                                    <span class="link-icon">🔗</span>
+                                    查看详情
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <header class="project-header">
+                                <h3>电商产品展示页面</h3>
+                                <div class="project-tags">
+                                    <span class="project-tag">HTML5</span>
+                                    <span class="project-tag">CSS3</span>
+                                    <span class="project-tag">UI设计</span>
+                                </div>
+                            </header>
+                            <p class="project-description">一个产品展示型的静态网页，展示了电商产品页面的布局和交互效果。包含产品图片展示、价格信息、购物按钮等元素。</p>
+                            <div class="project-features">
+                                <h4>主要特点：</h4>
+                                <ul>
+                                    <li>产品卡片式布局展示</li>
+                                    <li>鼠标悬停交互效果</li>
+                                    <li>响应式网格布局</li>
+                                    <li>现代化的视觉设计</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <h4>技术要点：</h4>
+                                <p>CSS Grid布局、过渡动画、伪元素使用、图片处理</p>
+                            </div>
+                            <footer class="project-footer">
+                                <a href="#" class="btn btn-primary">查看源码</a>
+                                <a href="#" class="btn btn-secondary">在线演示</a>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="project-card animate-on-scroll slide-up" data-category="HTML/CSS" style="transition-delay: 0.3s;">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250" alt="表单验证页面截图" loading="lazy" width="400" height="250">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="查看项目详情">
+                                    <span class="link-icon">🔗</span>
+                                    查看详情
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <header class="project-header">
+                                <h3>用户注册表单</h3>
+                                <div class="project-tags">
+                                    <span class="project-tag">HTML5</span>
+                                    <span class="project-tag">CSS3</span>
+                                    <span class="project-tag">表单验证</span>
+                                </div>
+                            </header>
+                            <p class="project-description">一个功能完整的用户注册表单，包含多种表单元素的验证和样式设计。展示了表单设计的基本原则和用户体验考虑。</p>
+                            <div class="project-features">
+                                <h4>主要特点：</h4>
+                                <ul>
+                                    <li>多种输入类型验证</li>
+                                    <li>友好的错误提示</li>
+                                    <li>焦点状态管理</li>
+                                    <li>响应式表单布局</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <h4>技术要点：</h4>
+                                <p>HTML5表单验证、CSS表单样式、焦点管理、用户体验优化</p>
+                            </div>
+                            <footer class="project-footer">
+                                <a href="#" class="btn btn-primary">查看源码</a>
+                                <a href="#" class="btn btn-secondary">在线演示</a>
+                            </footer>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="learning" class="learning animate-on-scroll slide-up" aria-labelledby="learning-heading">
+            <div class="container">
+                <header class="section-header animate-on-scroll slide-up">
+                    <h1 id="learning-heading">学习历程</h1>
+                    <span class="section-divider" aria-hidden="true"></span>
+                    <p class="section-subtitle">持续成长的技术探索之路</p>
+                </header>
+                
+                <div class="timeline">
+                    <article class="timeline-item animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <header class="timeline-header">
+                                <h3>系统学习前端开发</h3>
+                                <time datetime="2024-07">2024年7月 - 至今</time>
+                            </header>
+                            <p>开始系统学习前端开发技术，从HTML和CSS基础开始，逐步深入到现代前端技术栈。完成了多个实战项目，积累了扎实的编码经验。</p>
+                            <div class="timeline-tags">
+                                <span class="timeline-tag">学习规划</span>
+                                <span class="timeline-tag">项目实践</span>
+                                <span class="timeline-tag">技术社区</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <header class="timeline-header">
+                                <h3>HTML5 与 CSS3 精通</h3>
+                                <time datetime="2024-07">2024年7月 - 2024年9月</time>
+                            </header>
+                            <p>深入学习HTML5语义化标签和CSS3新特性，掌握Flexbox和Grid布局技术，能够独立完成复杂的响应式页面开发。</p>
+                            <div class="timeline-tags">
+                                <span class="timeline-tag">HTML5</span>
+                                <span class="timeline-tag">CSS3</span>
+                                <span class="timeline-tag">响应式设计</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <header class="timeline-header">
+                                <h3>开始 JavaScript 学习</h3>
+                                <time datetime="2024-10">2024年10月 - 至今</time>
+                            </header>
+                            <p>开启JavaScript学习之旅，目前正在掌握基础语法和核心概念。计划下一步深入学习DOM操作和事件处理。</p>
+                            <div class="timeline-tags">
+                                <span class="timeline-tag">JavaScript</span>
+                                <span class="timeline-tag">基础语法</span>
+                                <span class="timeline-tag">DOM</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item animate-on-scroll slide-up" style="transition-delay: 0.4s;">
+                        <div class="timeline-marker future" aria-hidden="true"></div>
+                        <div class="timeline-content future">
+                            <header class="timeline-header">
+                                <h3>框架学习计划</h3>
+                                <time datetime="2025-01">2025年1月 - 计划中</time>
+                            </header>
+                            <p>计划开始学习Vue.js或React框架，了解组件化开发思想，为构建更复杂的应用打下基础。</p>
+                            <div class="timeline-tags">
+                                <span class="timeline-tag">Vue.js</span>
+                                <span class="timeline-tag">React</span>
+                                <span class="timeline-tag">组件化</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <section class="learning-resources animate-on-scroll slide-up" aria-labelledby="resources-heading">
+                    <h2 id="resources-heading">学习资源与工具</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                            <h3>📖 技术文档</h3>
+                            <ul>
+                                <li><a href="https://developer.mozilla.org/zh-CN/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+                                <li><a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">W3C 官方文档</a></li>
+                                <li><a href="https://css-tricks.com/" target="_blank" rel="noopener noreferrer">CSS-Tricks</a></li>
+                            </ul>
+                        </div>
+                        <div class="resource-card animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                            <h3>🎓 在线课程</h3>
+                            <ul>
+                                <li>前端实战课程</li>
+                                <li>技术专栏阅读</li>
+                                <li>技术视频教程</li>
+                            </ul>
+                        </div>
+                        <div class="resource-card animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                            <h3>🛠️ 开发工具</h3>
+                            <ul>
+                                <li>VS Code 编辑器</li>
+                                <li>Chrome DevTools</li>
+                                <li>Git 版本控制</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section id="contact" class="contact animate-on-scroll slide-up" aria-labelledby="contact-heading">
+            <div class="container">
+                <header class="section-header animate-on-scroll slide-up">
+                    <h1 id="contact-heading">联系方式</h1>
+                    <span class="section-divider" aria-hidden="true"></span>
+                    <p class="section-subtitle">期待与您交流合作</p>
+                </header>
+                
+                <div class="contact-content">
+                    <div class="contact-info animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                        <p>如果对我的作品或技术能力感兴趣，欢迎通过以下方式联系我。我期待与志同道合的伙伴一起交流学习，也希望能有机会加入贵团队贡献自己的力量。</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-item animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <span class="contact-icon">📧</span>
+                                <div class="contact-details">
+                                    <strong>电子邮箱</strong>
+                                    <a href="mailto:your.email@example.com">your.email@example.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <span class="contact-icon">💼</span>
+                                <div class="contact-details">
+                                    <strong>GitHub</strong>
+                                    <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">github.com/yourusername</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <span class="contact-icon">🔗</span>
+                                <div class="contact-details">
+                                    <strong>LinkedIn</strong>
+                                    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">linkedin.com/in/yourusername</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-message animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                        <h3>给我留言</h3>
+                        <form class="contact-form" action="#" method="post">
+                            <div class="form-group animate-on-scroll slide-up" style="transition-delay: 0.1s;">
+                                <label for="name">姓名</label>
+                                <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                            </div>
+                            <div class="form-group animate-on-scroll slide-up" style="transition-delay: 0.2s;">
+                                <label for="email">邮箱</label>
+                                <input type="email" id="email" name="email" required placeholder="请输入您的邮箱">
+                            </div>
+                            <div class="form-group animate-on-scroll slide-up" style="transition-delay: 0.3s;">
+                                <label for="message">留言内容</label>
+                                <textarea id="message" name="message" required placeholder="请输入您想说的话" rows="5"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit animate-on-scroll slide-up" style="transition-delay: 0.4s;">发送留言</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">[黄钰钏]</span>
+                    <span class="footer-tagline">前端开发学习者</span>
+                </div>
+                <nav class="footer-nav" aria-label="页脚导航">
+                    <a href="#about">关于我</a>
+                    <a href="#skills">技能</a>
+                    <a href="#projects">项目</a>
+                    <a href="#contact">联系</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" aria-label="GitHub">
+                        <span>💻</span>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <span>💼</span>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="邮箱">
+                        <span>📧</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 [黄钰钏]. 保留所有权利。</p>
+                <p class="footer-note">网站由纯HTML和CSS构建，展示前端开发基础技能</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // DOM加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            // 滚动触发的动画效果
+            function animateOnScroll() {
+                const elements = document.querySelectorAll('.animate-on-scroll');
+                
+                elements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+            
+            // 初始化动画
+            animateOnScroll();
+            
+            // 滚动事件监听
+            window.addEventListener('scroll', function() {
+                animateOnScroll();
+                
+                // 回到顶部按钮显示/隐藏
+                const backToTop = document.querySelector('.back-to-top');
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('active');
+                } else {
+                    backToTop.classList.remove('active');
+                }
+                
+                // 导航栏滚动效果
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 100) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+            
+            // 回到顶部功能
+            const backToTop = document.querySelector('.back-to-top');
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // 夜间模式切换
+            const themeToggle = document.querySelector('.theme-toggle');
+            const body = document.body;
+            
+            // 检查本地存储中的主题偏好
+            if (localStorage.getItem('theme') === 'dark' || 
+                (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                body.classList.add('dark-theme');
+            }
+            
+            themeToggle.addEventListener('click', function() {
+                body.classList.toggle('dark-theme');
+                
+                // 保存主题偏好到本地存储
+                if (body.classList.contains('dark-theme')) {
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    localStorage.setItem('theme', 'light');
+                }
+            });
+            
+            // 移动端菜单切换
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                mobileMenuBtn.classList.toggle('active');
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                        
+                        // 关闭移动端菜单
+                        navLinks.classList.remove('active');
+                        mobileMenuBtn.classList.remove('active');
+                    }
+                });
+            });
+            
+            // 技能筛选功能
+            const skillCategories = document.querySelectorAll('.skill-category');
+            const filterButtons = document.querySelectorAll('.skill-filter-btn');
+            
+            if (filterButtons.length > 0) {
+                filterButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        const filter = this.getAttribute('data-filter');
+                        
+                        // 更新按钮状态
+                        filterButtons.forEach(btn => btn.classList.remove('active'));
+                        this.classList.add('active');
+                        
+                        // 筛选技能类别
+                        skillCategories.forEach(category => {
+                            if (filter === 'all' || category.getAttribute('data-category') === filter) {
+                                category.style.display = 'block';
+                                category.classList.add('active');
+                            } else {
+                                category.style.display = 'none';
+                                category.classList.remove('active');
+                            }
+                        });
+                    });
+                });
+            }
+            
+            // 项目卡片悬停效果增强
+            const projectCards = document.querySelectorAll('.project-card');
+            projectCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // 联系表单提交处理
+            const contactForm = document.querySelector('.contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // 简单的表单验证
+                    const name = document.querySelector('#name').value;
+                    const email = document.querySelector('#email').value;
+                    const message = document.querySelector('#message').value;
+                    
+                    if (name && email && message) {
+                        // 这里可以添加实际的表单提交逻辑
+                        alert('感谢您的留言！我会尽快回复您。');
+                        contactForm.reset();
+                    } else {
+                        alert('请填写所有必填字段。');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
